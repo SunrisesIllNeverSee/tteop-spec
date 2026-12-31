@@ -39,6 +39,7 @@ To sign off, use `git commit -s` or add `Signed-off-by: Your Name <your.email@ex
 2. Create a branch from `main`
 3. Make your changes
 4. Ensure tests pass: `node conformance/tteop-runner.mjs`
+   - If you change `lib/` or `conformance/`, you can check speed with `npm run bench`. CodSpeed also reports it on the pull request.
 5. Sign off your commits (`git commit -s`)
 6. Open a pull request
 7. For normative changes, reference the TEP number

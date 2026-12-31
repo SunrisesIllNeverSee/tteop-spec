@@ -1,5 +1,6 @@
 # TTEOP — Token Telemetry Evaluation Operator Protocol
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/SunrisesIllNeverSee/tteop-spec?utm_source=badge)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22180348.svg)](https://doi.org/10.5281/zenodo.22180348)
 [![npm version](https://img.shields.io/npm/v/tteop-spec.svg)](https://www.npmjs.com/package/tteop-spec)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
